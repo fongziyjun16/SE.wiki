@@ -33,7 +33,7 @@
 
 ##### refresh
 
-- Path: "register"
+- Path: "refresh"
 - Method: POST
 - Parameter:
   - token string
