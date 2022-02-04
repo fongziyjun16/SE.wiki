@@ -41,3 +41,48 @@
 - Return
   - success:
     - new token string
+
+### Admin
+
+ -   Context Path: "/admin"
+#### login
+ - Path: "/login"
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - token
+ 
+#### register
+ - Path: "/register"
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - "successful"
+#### change password
+ - Path: "/changePassword "
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - "success"
+#### delete admin user
+ - Path: "/deleteAdmin"
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - "success"
