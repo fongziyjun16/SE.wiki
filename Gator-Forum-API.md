@@ -29,7 +29,31 @@
     - MD5 encoding
 - Return
   - success:
-    - related message
+    - "success"
+
+#### change password
+
+ - Path: "/changePassword "
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - "success"
+
+#### delete user
+
+ - Path: "/deleteUser"
+ - Method: POST
+ - Parameters:
+	 - username string
+	 - password string
+		 - MD5 encoding
+ - Return
+	 - success:
+		 - "success"
 
 ##### refresh
 
@@ -45,7 +69,9 @@
 ### Admin
 
  -   Context Path: "/admin"
+
 #### login
+
  - Path: "/login"
  - Method: POST
  - Parameters:
@@ -57,6 +83,7 @@
 		 - token
  
 #### register
+
  - Path: "/register"
  - Method: POST
  - Parameters:
@@ -66,7 +93,9 @@
  - Return
 	 - success:
 		 - "successful"
+
 #### change password
+
  - Path: "/changePassword "
  - Method: POST
  - Parameters:
@@ -76,7 +105,9 @@
  - Return
 	 - success:
 		 - "success"
+
 #### delete admin user
+
  - Path: "/deleteAdmin"
  - Method: POST
  - Parameters:
