@@ -1,0 +1,23 @@
+# /Homepage
+* Path: `/api/queryList` (for now)
+* Method: GET
+* Input: 
+   1. `count`: the number of pages that are loaded at once
+   2. `type`: 'hottest' || 'latest'
+   3. `groupName`: null
+* Return:
+   1. `id`: post id
+   2. `owner`: the owner of this post
+   3. `owner_href`: the link to the personal page of this user
+   4. `title`: title of the post
+   5. `title_href`: link of the post
+   6. `logo`: user profile photo
+   7. `group`: group name
+   8. `group_href`: group link
+   9. `content`: first 100 words of the post
+   10. `updatedAt`: last update time
+   11. `collection`: number of collections
+   12. `like`: number of likes
+   13. `reply`: number of replies
+
+
