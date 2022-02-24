@@ -44,7 +44,7 @@
    13. `reply`: number of replies
 
 # /account/selectGroups/created
-* get created groups
+* get **created** groups
 * Path: `/api/getCreatedGroup` (for now)
 * Method: GET
 * Input: 
@@ -53,6 +53,22 @@
   1. group id
   2. groupName
   3. groupDescription
+  5. groupAvatar
+  6. createdAt
+  7. numberOfMember
+  8. numberOfPost
+
+# /account/selectGroups/joined
+* get **joined** groups
+* Path: `/api/getJoinedGroup` (for now)
+* Method: GET
+* Input: 
+  1. userName
+* Return:
+  1. group id
+  2. groupName
+  3. groupDescription
+  4. group_href
   5. groupAvatar
   6. createdAt
   7. numberOfMember
