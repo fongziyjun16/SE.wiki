@@ -1,4 +1,5 @@
 # /Homepage
+* Display hottest posts
 * Path: `/api/queryList` (for now)
 * Method: GET
 * Input: 
@@ -21,6 +22,7 @@
    13. `reply`: number of replies
 
 # /search
+* search
 * Path: `/api/search` (for now)
 * Method: GET
 * Input: 
@@ -41,4 +43,18 @@
    12. `like`: number of likes
    13. `reply`: number of replies
 
-
+# /account/selectGroups/created
+* get created groups
+* Path: `/api/getCreatedGroup` (for now)
+* Method: GET
+* Input: 
+  1. userName
+* Return:
+  1. group id
+  2. groupName
+  3. groupDescription
+  4. group_href
+  5. groupAvatar
+  6. createdAt
+  7. numberOfMember
+  8. numberOfPost
