@@ -53,7 +53,6 @@
   1. group id
   2. groupName
   3. groupDescription
-  4. group_href
   5. groupAvatar
   6. createdAt
   7. numberOfMember
