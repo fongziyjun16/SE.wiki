@@ -9,12 +9,9 @@
 * Return:
    1. `id`: post id
    2. `owner`: the owner of this post
-   3. `owner_href`: the link to the personal page of this user
    4. `title`: title of the post
-   5. `title_href`: link of the post
    6. `logo`: user profile photo
    7. `group`: group name
-   8. `group_href`: group link
    9. `content`: first 100 words of the post
    10. `updatedAt`: last update time
    11. `collection`: number of collections
@@ -31,12 +28,9 @@
 * Return:
    1. `id`: post id
    2. `owner`: the owner of this post
-   3. `owner_href`: the link to the personal page of this user
    4. `title`: title of the post
-   5. `title_href`: link of the post
    6. `logo`: user profile photo
    7. `group`: group name
-   8. `group_href`: group link
    9. `content`: first 100 words of the post
    10. `updatedAt`: last update time
    11. `collection`: number of collections
@@ -68,7 +62,6 @@
   1. group id
   2. groupName
   3. groupDescription
-  4. group_href
   5. groupAvatar
   6. createdAt
   7. numberOfMember
