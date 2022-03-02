@@ -73,3 +73,14 @@
   6. createdAt
   7. numberOfMember
   8. numberOfPost
+
+# /form/createGroup
+* create a new group, no duplicate name, maximum 5 groups per user
+* Path: `/api/createGroup` (for now)
+* Method: POST
+* Input: 
+  1. groupName
+  2. groupDescription
+  3. time (create time)
+* Return:
+  1. message (success or fail)
