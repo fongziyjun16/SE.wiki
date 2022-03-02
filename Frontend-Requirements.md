@@ -82,5 +82,9 @@
   1. groupName
   2. groupDescription
   3. time (create time)
+  4. userId
 * Return:
-  1. message (success or fail)
+  1. message 
+    - Ok: success
+    - Name: duplicate name
+    - Count: more than 5 
