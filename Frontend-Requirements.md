@@ -84,13 +84,25 @@
 
 
 # /group
-* list of posts of a group
+* basic information of a group
+* Path: `/api/getGroupBasic` (for now)
+* Method: GET
+* Input: 
+  1. groupName
+* Return:
+  1. groupOwner
+  2. groupName
+  3. groupDescription
+  4. groupAvatar
+  5. createdAt
+  6. #member
+     
+# /group/component/hottest
+* list of `posts` in the hottest order
 * Path: `/api/getGroupPosts` (for now)
 * Method: GET
 * Input: 
-  1. count (how many posts are displayed at once)
-  2. type (hottest/latest: the sequence of posts)
-  3. groupName
+  1. groupName
+  2. type: hottest
 * Return:
-  6. postList (list of posts, each post should include {postid, owner, title, logo(user avatar), updatedAt, collection, like, reply, content})
-     
+  1. list of posts, and each post should include postid, owner, title, logo, updatedAt, collection, like, reply, content
