@@ -84,18 +84,13 @@
 
 
 # /group
-* group page
-* Path: `/api/getGroupInfo` (for now)
+* list of posts of a group
+* Path: `/api/getGroupPosts` (for now)
 * Method: GET
 * Input: 
   1. count (how many posts are displayed at once)
   2. type (hottest/latest: the sequence of posts)
   3. groupName
 * Return:
-  1. groupName
-  2. groupDescription
-  3. groupAvatar
-  4. createdAt
-  5. groupMember (the number of group members)
   6. postList (list of posts, each post should include {postid, owner, title, logo(user avatar), updatedAt, collection, like, reply, content})
      
