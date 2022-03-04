@@ -106,3 +106,13 @@
   2. type: hottest
 * Return:
   1. list of posts, and each post should include postid, owner, title, logo, updatedAt, collection, like, reply, content
+
+# /group/component/latest
+* list of `posts` in the hottest order
+* Path: `/api/getGroupPosts` (for now)
+* Method: GET
+* Input: 
+  1. groupName
+  2. type: lattest
+* Return:
+  1. list of posts, and each post should include postid, owner, title, logo, updatedAt, collection, like, reply, content
