@@ -4,6 +4,9 @@ There are 8 parts in this documentation.
 
 ## Base Info
 
+### Base URL
+**http://167.71.166.120:10010/gf/api**
+
 ### Security
 **ApiAuthToken**  
 
