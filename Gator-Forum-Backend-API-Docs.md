@@ -16,11 +16,12 @@ There are 8 parts in this documentation.
 |Name|token|
 
 ## Parts
-- My favorite search engine is [Duck Duck Go](https://duckduckgo.com).
-- 
-- 
-- 
-- 
-- 
-- 
+- [User Management](https://github.com/fongziyjun16/SE/wiki/Backend-API---User-Management).
+- [Community Management](https://duckduckgo.com).
+- [Static Resource Management](https://duckduckgo.com).
+- [Article Management](https://duckduckgo.com).
+- [Article Type Management](https://duckduckgo.com).
+- [Article Like Management](https://duckduckgo.com).
+- [Article Favorite Management](https://duckduckgo.com).
+- [Article Comment Management](https://duckduckgo.com).
 
