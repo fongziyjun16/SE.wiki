@@ -105,14 +105,85 @@
   1. groupName
   2. type: hottest
 * Return:
-  1. list of posts, and each post should include postid, owner, title, logo, updatedAt, collection, like, reply, content
+  1. list of posts, and each post should include postid, owner, title, avatar, updatedAt, collection, like, reply, content
 
 # /group/component/latest
-* list of `posts` in the hottest order
+* list of `posts` in the latest order
 * Path: `/api/getGroupPosts` (for now)
 * Method: GET
 * Input: 
   1. groupName
   2. type: lattest
 * Return:
-  1. list of posts, and each post should include postid, owner, title, logo, updatedAt, collection, like, reply, content
+  1. list of posts, and each post should include postid, owner, title, avatar, updatedAt, collection, like, reply, content
+
+# /group/management/components/analysis
+* pending, haven't decide the content yet
+
+# /group/management/components/basicInfo
+* manage basic information of a group, can update information or delete group
+## getBasicInfo()  
+* get basic information of a group
+* Path: `/api/getBasicInfo` (for now)
+* Method: GET
+* Input: 
+  1. groupName
+* Return:
+  1. groupId
+  2. name
+  3. owner
+  4. avatar
+  5. description
+  6. createdAt
+## updateGroupInfo()
+* update group information, note that only `name`, `avatar`, `description` are changeable
+* Path: `/api/updateGroupInfo` (for now)
+* Method: POST
+* Input: 
+  1. id
+  2. owner
+  3. name
+  4. description
+  5. createdAt
+* Return:
+  1. successful or not
+## deleteGroup()
+* Path: `/api/deleteGroup` (for now)
+* Method: POST
+* Input: 
+  1. groupName
+* Return:
+  1. successful or not
+
+# /group/management/components/member
+* manage group members, can delete a member
+## getMember()
+* Path: `/api/getMember` (for now)
+* Method: GET
+* Input: 
+  1. groupName
+* Return:
+  1. A list of members, each member has a avatar and username
+## deleteMember()
+* Path: `/api/deleteMember` (for now)
+* Method: POST
+* Input: 
+  1. groupName
+  2. username
+* Return:
+  1. successful or not
+
+# /group/management/components/notification
+PENDING
+
+## /group/management/components/post
+* manage posts, can delete a post
+* Path: `/api/deletePost` (for now)
+* Method: POST
+* Input: 
+  1. postid
+* Return:
+  1. successful or not
+
+
+
