@@ -90,7 +90,7 @@
   1. groupName
   4. username
   2. title
-  5. description
+  5. content
   3. time (create time)
 * Return:
   1. message (success or not)
