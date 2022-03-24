@@ -82,6 +82,19 @@
     - Name: duplicate name
     - Count: more than 5 
 
+# /form/createPost
+* create a post
+* Path: `/api/createPost` (for now)
+* Method: POST
+* Input: 
+  1. groupName
+  4. username
+  2. title
+  5. description
+  3. time (create time)
+* Return:
+  1. message (success or not)
+  2. postid (if success) 
 
 # /group
 * basic information of a group
