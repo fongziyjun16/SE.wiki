@@ -200,13 +200,13 @@ PENDING
 
 #/account/center
 * include basic information, and tabs <Collection, Following, Follower, Blacklist>
-* Path: `/api/queryCurrent`
+* Path: `/api/queryCurrent` (user.js)
 * Method: GET
 * Input:
   1. username
 * Return
   0. name 
-  1. age
+  1. birthday
   2. avatar
   3. email
   4. signature
@@ -216,7 +216,33 @@ PENDING
   8. city
   9. grade
   10. phone
-  11. interests
-  12. courses
+  11. interests, in the format of {key:..., label:...}
+  12. courses, in the format of {key:..., label:...}
 
+#/account/center/components/Collection
+* Collection tab
+* Path: `/api/getPersonalCollection` (user.js)
+* Method: GET
+* Input:
+  1. username
+* Return
+  1. lists of posts, each post has <id, owner, title, logo, group, updatedAt, collection, like, reply, content>
+
+#/account/center/components/Follower
+* Follower tab
+## removeFollower()
+* Path: `/api/removeFollower` (user.js)
+* Method: POST
+* Input:
+  1. username
+  2. followerName
+* Return
+  1. successful or not
+## getPersonalFollower()
+* Path: `/api/getPersonalFollower` (user.js)
+* Method: GET
+* Input:
+  1. username
+* Return
+  1. lists of followers, each follower includes username and avatar, in the order of time
 
