@@ -230,6 +230,13 @@ PENDING
 
 #/account/center/components/Follower
 * Follower tab
+## getPersonalFollower()
+* Path: `/api/getPersonalFollower` (user.js)
+* Method: GET
+* Input:
+  1. username
+* Return
+  1. lists of followers, each follower includes username and avatar, in the order of time
 ## removeFollower()
 * Path: `/api/removeFollower` (user.js)
 * Method: POST
@@ -238,11 +245,39 @@ PENDING
   2. followerName
 * Return
   1. successful or not
-## getPersonalFollower()
-* Path: `/api/getPersonalFollower` (user.js)
+
+#/account/center/components/Following
+* Following tab
+## getPersonalFollowing()
+* Path: `/api/getPersonalFollowing` (user.js)
 * Method: GET
 * Input:
   1. username
 * Return
-  1. lists of followers, each follower includes username and avatar, in the order of time
+  1. lists of followings, each follower includes username and avatar, in the order of time
+## removeFollowing()
+* Path: `/api/removeFollowing` (user.js)
+* Method: POST
+* Input:
+  1. username
+  2. followingName
+* Return
+  1. successful or not
 
+#/account/center/components/Blacklist
+* Blacklist tab
+## getPersonalBlacklist()
+* Path: `/api/getPersonalBlacklist` (user.js)
+* Method: GET
+* Input:
+  1. username
+* Return
+  1. lists of Blacklists, each Blacklist includes username and avatar, in the order of time
+## removeBlacklist()
+* Path: `/api/removeBlacklist` (user.js)
+* Method: POST
+* Input:
+  1. username
+  2. BlacklistName
+* Return
+  1. successful or not
