@@ -198,7 +198,7 @@ PENDING
 * Return:
   1. successful or not
 
-#/account/center
+# /account/center
 * include basic information, and tabs <Collection, Following, Follower, Blacklist>
 * Path: `/api/queryCurrent` (user.js)
 * Method: GET
