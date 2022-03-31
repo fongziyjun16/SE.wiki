@@ -9,9 +9,9 @@
   4. `type`: "account"
 * Return:
   1. `code`: 
-    > 200: success
-    > 400: bad request || bad parameters
-    > 500: server error
+    * 200: success
+    * 400: bad request || bad parameters
+    * 500: server error
   2. `message`: token, used to set cookies; all request must carry this token
 
 # /Homepage  (+)
@@ -85,14 +85,14 @@
   3. `PageSize`
 * Return:
   1. `ArticleComments`:
-    > ArticleID: post id
-    > CommentID
-    > ID
-    > Username
-    > avatar (-)
-    > Content
-    > CreateDay
-    > likes (-)
+    * ArticleID: post id
+    * CommentID
+    * ID
+    * Username
+    * avatar (-)
+    * Content
+    * CreateDay
+    * likes (-)
   2. `PageNO`
   3. `PageSize`
   4. `TotalPageNO`
