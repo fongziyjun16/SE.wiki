@@ -1,4 +1,22 @@
-# /Homepage
+# /user/login (+)
+* user login interface
+* Path: `/api/user/login` (login.js)
+* Method: POST
+* Input:
+  1. `autoLogin`: true or false
+  2. username
+  3. password
+  4. type: "account"
+* Return:
+  1. code: 
+    > 200: success
+    > 400: bad request || bad parameters
+    > 500: server error
+  2. message: token, used to set cookies; all request must carry this token
+  3. Nickname: the name displayed after login
+
+
+# /Homepage  (+)
 * Display some posts (random right now)
 * Path: `/api/article/getarticlelist` 
 * Method: GET
