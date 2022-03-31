@@ -22,18 +22,18 @@
    1. `PageNO`
    2. `PageSize`: how many posts are displayed at one page
 * Return:
-   1. `ID`: post id
-   2. `Username`: the owner of this post
-   3. `CommunityID`: group id
-   4. `Title`: title of the post
+   1. `id`: post id
+   2. `name`: the owner of this post
+   3. `groupID`: group id
+   4. `title`: title of the post
    6. `logo`: user profile photo (-)
    7. `group`: group name (-)
-   8. `CreateDay`: create time
-   9. `Content`: first 100 words of the post
+   8. `createdAt`: create time
+   9. `content`: first 100 words of the post
    10. `updatedAt`: last update time (-)
-   11. `collection`: number of collections (-)
-   12. `like`: number of likes (-)
-   13. `reply`: number of replies (-)
+   11. `collection`: number of collections 
+   12. `like`: number of likes 
+   13. `reply`: number of replies 
    
 # /group/post (+)
 * post page
@@ -57,23 +57,27 @@
   12. `ID`: post id
   13. `TypeName`
 
-# /group/post/components/collection
+# /group/post/components/collection (+)
 * get users who collected this post
 * Path: `/api/getCollection`
 * Method: GET
 * Input: 
   1. ID: post id
 * Return:
-  1. list of users, each user has an avatar and a name
+  1. list of users:
+    * `avatar` (-)
+    * `name`
 
-# /group/post/components/like
+# /group/post/components/like (+)
 * get users who liked this post
 * Path: `/api/getLike`
 * Method: GET
 * Input: 
   1. ID: post id
 * Return:
-  1. list of users, each user has an avatar and a name
+  1. list of users:
+    * `avatar` (-)
+    * `name`
 
 # /group/post/components/reply (+)
 * get reply list
@@ -96,6 +100,22 @@
   2. `PageNO`
   3. `PageSize`
   4. `TotalPageNO`
+
+# /group/contents (+)
+* basic information of a group
+* Path: `/api/community/getone` (getGroupInfo.js)
+* Method: GET
+* Input: 
+  1. `groupID`
+  2. `name`
+* Return:
+  1. Creator
+  2. Name
+  3. Description
+  4. groupAvatar (-)
+  5. CreateDay
+  6. # of member (-)
+  7. ID
 
 # /search
 * search
@@ -175,19 +195,6 @@
   1. message (success or not)
   2. postid (if success) 
 
-# /group
-* basic information of a group
-* Path: `/api/getGroupBasic` (for now)
-* Method: GET
-* Input: 
-  1. groupName
-* Return:
-  1. groupOwner
-  2. groupName
-  3. groupDescription
-  4. groupAvatar
-  5. createdAt
-  6. #member
 
 
      
