@@ -7,16 +7,19 @@
    2. `type`: 'hottest' || 'latest'
    3. `groupName`: null
 * Return:
-   1. `id`: post id
-   2. `owner`: the owner of this post
-   4. `title`: title of the post
-   6. `logo`: user profile photo
-   7. `group`: group name
-   9. `content`: first 100 words of the post
-   10. `updatedAt`: last update time
-   11. `collection`: number of collections
-   12. `like`: number of likes
-   13. `reply`: number of replies
+   1. `ID`: post id
+   2. `Username`: the owner of this post
+   3. `CommunityID`: group id
+   4. `Title`: title of the post
+   6. `logo`: user profile photo (-)
+   7. `group`: group name (-)
+   8. `CreateDay`: create time
+   9. `Content`: first 100 words of the post
+   10. `updatedAt`: last update time (-)
+   11. `collection`: number of collections (-)
+   12. `like`: number of likes (-)
+   13. `reply`: number of replies (-)
+   
 
 # /search
 * search
