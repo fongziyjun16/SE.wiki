@@ -107,15 +107,15 @@
 * Method: GET
 * Input: 
   1. `groupID`
-  2. `name`
+  2. `username`
 * Return:
-  1. Creator
-  2. Name
-  3. Description
+  1. groupOwner: Creator
+  2. groupName: Name
+  3. groupDescription: Description
   4. groupAvatar (-)
-  5. CreateDay
-  6. # of member (-)
-  7. ID
+  5. createdAt: CreateDay
+  6. groupMember: Count
+  7. id: data.ID
 
 # /search
 * search
