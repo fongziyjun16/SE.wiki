@@ -4,17 +4,15 @@
 * Method: POST
 * Input:
   1. `autoLogin`: true or false
-  2. username
-  3. password
-  4. type: "account"
+  2. `username`
+  3. `password`
+  4. `type`: "account"
 * Return:
-  1. code: 
+  1. `code`: 
     > 200: success
     > 400: bad request || bad parameters
     > 500: server error
-  2. message: token, used to set cookies; all request must carry this token
-  3. Nickname: the name displayed after login
-
+  2. `message`: token, used to set cookies; all request must carry this token
 
 # /Homepage  (+)
 * Display some posts (random right now)
@@ -42,22 +40,22 @@
 * Path: `api/article/getone` (getPost.js)
 * Method: GET
 * Input: 
-  1. ID: post id
-  2. username (-)
+  1. `ID`: post id
+  2. `username` (-)
 * Return:
-  1. CommunityName: group name
-  2. Title
-  3. Content
-  4. owner (-)
-  5. avatar (-)
-  6. updatedAt (-)
-  7. liked: if this user liked this post, return '1'; else return '0' (-)
-  8. collected: if this user collected this post, return '1'; else return '0' (-)
-  9. NumLike: number of likes of this post
-  10. NumComment: number of replies of this post
-  11. NumFavorite: number of collections of this post
-  12. ID: post id
-  13. TypeName
+  1. `CommunityName`: group name
+  2. `Title`
+  3. `Content`
+  4. `owner` (-)
+  5. `avatar` (-)
+  6. `updatedAt` (-)
+  7. `liked`: if this user liked this post, return '1'; else return '0' (-)
+  8. `collected`: if this user collected this post, return '1'; else return '0' (-)
+  9. `NumLike`: number of likes of this post
+  10. `NumComment`: number of replies of this post
+  11. `NumFavorite`: number of collections of this post
+  12. `ID`: post id
+  13. `TypeName`
 
 # /group/post/components/collection
 * get users who collected this post
@@ -78,18 +76,26 @@
   1. list of users, each user has an avatar and a name
 
 # /group/post/components/reply
-* get comment list
-* Path: `/api/getCollection`
+* get reply list
+* Path: `/api/articlecomment/getbyarticleid` (getPost.js)
 * Method: GET
 * Input: 
-  1. ID: post id
+  1. `ID`: post id
+  2. `PageNO`
+  3. `PageSize`
 * Return:
-  1. list of comments, each comment has:
-    > onwer
-    > avatar
-    > content
-    > createdAt
-    > likes
+  1. list of `comments`, each comment has:
+    > ArticleID: post id
+    > CommentID
+    > ID
+    > Username
+    > avatar (-)
+    > Content
+    > CreateDay
+    > likes (-)
+  2. `PageNO`
+  3. `PageSize`
+  4. `TotalPageNO`
 
 # /search
 * search
