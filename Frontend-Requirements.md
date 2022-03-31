@@ -1,11 +1,10 @@
 # /Homepage
-* Display hottest posts
-* Path: `/api/queryList` (for now)
+* Display some posts (random right now)
+* Path: `/api/article/getarticlelist` 
 * Method: GET
 * Input: 
-   1. `count`: the number of pages that are loaded at once
-   2. `type`: 'hottest' || 'latest'
-   3. `groupName`: null
+   1. `PageNO`
+   2. `PageSize`: how many posts are displayed at one page
 * Return:
    1. `ID`: post id
    2. `Username`: the owner of this post
