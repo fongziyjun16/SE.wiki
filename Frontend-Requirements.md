@@ -59,6 +59,38 @@
   12. ID: post id
   13. TypeName
 
+# /group/post/components/collection
+* get users who collected this post
+* Path: `/api/getCollection`
+* Method: GET
+* Input: 
+  1. ID: post id
+* Return:
+  1. list of users, each user has an avatar and a name
+
+# /group/post/components/like
+* get users who liked this post
+* Path: `/api/getLike`
+* Method: GET
+* Input: 
+  1. ID: post id
+* Return:
+  1. list of users, each user has an avatar and a name
+
+# /group/post/components/reply
+* get comment list
+* Path: `/api/getCollection`
+* Method: GET
+* Input: 
+  1. ID: post id
+* Return:
+  1. list of comments, each comment has:
+    > onwer
+    > avatar
+    > content
+    > createdAt
+    > likes
+
 # /search
 * search
 * Path: `/api/search` (for now)
