@@ -75,7 +75,7 @@
 * Return:
   1. list of users, each user has an avatar and a name
 
-# /group/post/components/reply
+# /group/post/components/reply (+)
 * get reply list
 * Path: `/api/articlecomment/getbyarticleid` (getPost.js)
 * Method: GET
