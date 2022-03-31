@@ -37,6 +37,27 @@
    12. `like`: number of likes (-)
    13. `reply`: number of replies (-)
    
+# /group/post (+)
+* post page
+* Path: `api/article/getone` (getPost.js)
+* Method: GET
+* Input: 
+  1. ID: post id
+  2. username (-)
+* Return:
+  1. CommunityName: group name
+  2. Title
+  3. Content
+  4. owner (-)
+  5. avatar (-)
+  6. updatedAt (-)
+  7. liked: if this user liked this post, return '1'; else return '0' (-)
+  8. collected: if this user collected this post, return '1'; else return '0' (-)
+  9. NumLike: number of likes of this post
+  10. NumComment: number of replies of this post
+  11. NumFavorite: number of collections of this post
+  12. ID: post id
+  13. TypeName
 
 # /search
 * search
@@ -130,25 +151,7 @@
   5. createdAt
   6. #member
 
-# /group/post
-* post page
-* Path: `api/getPost`
-* Method: GET
-* Input: 
-  1. postid
-  2. username
-* Return:
-  1. postid
-  2. title
-  3. content
-  4. owner
-  5. avatar
-  6. updatedAt
-  7. liked: if this user liked this post, return '1'; else return '0'
-  8. collected: if this user collected this post, return '1'; else return '0'
-  9. likes: number of likes of this post
-  10. replies: number of replies of this post
-  11. collections: number of collections of this post
+
      
 # /group/component/hottest
 * list of `posts` in the hottest order
