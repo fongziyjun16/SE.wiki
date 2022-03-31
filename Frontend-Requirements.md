@@ -84,7 +84,7 @@
   2. `PageNO`
   3. `PageSize`
 * Return:
-  1. list of `comments`, each comment has:
+  1. `ArticleComments`:
     > ArticleID: post id
     > CommentID
     > ID
