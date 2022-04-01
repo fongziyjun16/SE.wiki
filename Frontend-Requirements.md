@@ -121,24 +121,27 @@
   7. id: data.ID
   8. ifexit: true || false; if this user a member of this group
 
-# /group/component/latest
+# /group/component/latest (+)
 * list of `posts` in the latest order
-* Path: `/api/getGroupPosts` (for now)
+* Path: `/api/article/getarticlelistbycommunityid` (getGroupInfo.js)
 * Method: GET
 * Input: 
-  1. groupName
-  2. type: lattest
+  1. id: groupID
+  2. type: latest || hottest (-)
+  3. pageNO
+  4: pageSize
 * Return:
   1. `posts`
-    * postid
-    * owner
-    * title
-    * avatar
-    * updatedAt
-    * collection
-    * like
-    * reply
-    * content
+    * id: ID
+    * name: Username
+    * title: Title
+    * avatar (-)
+    * updatedAt (-)
+    * createdAt: CreateDay
+    * collection: CountFavorite
+    * like: CountLike
+    * reply: CountComment
+    * content: Content
 
 # /search
 * search
