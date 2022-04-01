@@ -121,6 +121,25 @@
   7. id: data.ID
   8. ifexit: true || false; if this user a member of this group
 
+# /group/component/latest
+* list of `posts` in the latest order
+* Path: `/api/getGroupPosts` (for now)
+* Method: GET
+* Input: 
+  1. groupName
+  2. type: lattest
+* Return:
+  1. `posts`
+    * postid
+    * owner
+    * title
+    * avatar
+    * updatedAt
+    * collection
+    * like
+    * reply
+    * content
+
 # /search
 * search
 * Path: `/api/search` (for now)
@@ -212,15 +231,7 @@
 * Return:
   1. list of posts, and each post should include postid, owner, title, avatar, updatedAt, collection, like, reply, content
 
-# /group/component/latest
-* list of `posts` in the latest order
-* Path: `/api/getGroupPosts` (for now)
-* Method: GET
-* Input: 
-  1. groupName
-  2. type: lattest
-* Return:
-  1. list of posts, and each post should include postid, owner, title, avatar, updatedAt, collection, like, reply, content
+
 
 # /group/management/components/analysis
 * pending, haven't decide the content yet
