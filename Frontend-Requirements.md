@@ -143,6 +143,27 @@
     * reply: CountComment
     * content: Content
 
+# /account/center (+)
+* include basic information, and tabs <Collection, Following, Follower, Blacklist>
+* Path: `/api/user/getuserinfo` (user.js)
+* Method: GET
+* Input:
+  1. username
+* Return
+  0. name 
+  1. birthday 
+  2. avatar (-)
+  3. email (-) 
+  4. signature (-)
+  5. major: Department 
+  6. country: (-)
+  7. province/county: (-)
+  8. city: (-)
+  9. grade: (-)
+  10. phone: (-)
+  11. interests, in the format of {key:..., label:...} (-)
+  12. courses, in the format of {key:..., label:...} (-)
+
 # /search
 * search
 * Path: `/api/search` (for now)
@@ -303,27 +324,6 @@ PENDING
   1. postid
 * Return:
   1. successful or not
-
-# /account/center
-* include basic information, and tabs <Collection, Following, Follower, Blacklist>
-* Path: `/api/queryCurrent` (user.js)
-* Method: GET
-* Input:
-  1. username
-* Return
-  0. name 
-  1. birthday
-  2. avatar
-  3. email
-  4. signature
-  5. major
-  6. country
-  7. province/county
-  8. city
-  9. grade
-  10. phone
-  11. interests, in the format of {key:..., label:...}
-  12. courses, in the format of {key:..., label:...}
 
 #/account/center/components/Collection
 * Collection tab
