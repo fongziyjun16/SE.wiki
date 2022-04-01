@@ -27,14 +27,15 @@
    3. `groupID`: group id
    4. `title`: title of the post
    6. `logo`: user profile photo (-)
-   7. `group`: group name (-)
+   7. `group`: group name 
    8. `createdAt`: create time
-   9. `content`: first 100 words of the post
+   9. `content`: Content
    10. `updatedAt`: last update time (-)
    11. `collection`: number of collections 
    12. `like`: number of likes 
    13. `reply`: number of replies 
-   
+   14. `createdAt`: CreateDay
+
 # /group/post (+)
 * post page
 * Path: `api/article/getone` (getPost.js)
@@ -108,6 +109,8 @@
 * Input: 
   1. `groupID`
   2. `username`
+  3. `pageNO`
+  4. `pageSize`
 * Return:
   1. groupOwner: Creator
   2. groupName: Name
@@ -116,6 +119,7 @@
   5. createdAt: CreateDay
   6. groupMember: Count
   7. id: data.ID
+  8. ifexit: true || false; if this user a member of this group
 
 # /search
 * search
