@@ -26,7 +26,7 @@
    2. `name`: the owner of this post
    3. `groupID`: group id
    4. `title`: title of the post
-   6. `logo`: user profile photo (-)
+   6. `logo`: user profile photo
    7. `group`: group name 
    8. `createdAt`: create time
    9. `content`: Content
@@ -48,7 +48,7 @@
   2. `Title`
   3. `Content`
   4. `Owner` 
-  5. `avatar` (-)
+  5. `avatar` 
   6. `UpdatedAt` 
   7. `Liked`: if this user liked this post, return true; else return false 
   8. `Favorited`: if this user collected this post, return true; else return false
@@ -66,7 +66,7 @@
   1. ID: post id
 * Return:
   1. list of users:
-    * `avatar` (-)
+    * `avatar`
     * `name`
 
 # /group/post/components/like (+)
@@ -77,7 +77,7 @@
   1. ID: post id
 * Return:
   1. list of users:
-    * `avatar` (-)
+    * `avatar`
     * `name`
 
 # /group/post/components/reply (+)
@@ -94,7 +94,7 @@
     * CommentID
     * ID
     * Username
-    * avatar (-)
+    * avatar 
     * Content
     * CreateDay
     * likes (-)
@@ -135,7 +135,7 @@
     * id: ID
     * name: Username
     * title: Title
-    * avatar (-)
+    * avatar 
     * updatedAt (-)
     * createdAt: CreateDay
     * collection: CountFavorite
@@ -152,7 +152,7 @@
 * Return
   0. name 
   1. birthday 
-  2. avatar (-)
+  2. avatar 
   3. email (-) 
   4. signature (-)
   5. major: Department 
@@ -325,13 +325,14 @@ PENDING
 * Return:
   1. successful or not
 
-#/account/center/components/Collection
+#/account/center/components/Collection (+)
 * Collection tab
 ## getPersonalCollection()
 * Path: `/api/getPersonalCollection` (user.js)
 * Method: GET
 * Input:
-  1. username
+  1. pageNO
+  2. pageSize
 * Return
   1. lists of posts, each post has <id, owner, title, logo, group, updatedAt, collection, like, reply, content>
 ## removeCollection()
