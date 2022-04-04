@@ -327,7 +327,7 @@ PENDING
 
 #/account/center/components/Collection (+)
 * Collection tab
-## getPersonalCollection()
+## getPersonalCollection() (+)
 * Path: `/api/getPersonalCollection` (user.js)
 * Method: GET
 * Input:
@@ -344,13 +344,12 @@ PENDING
 * Return:
   1. successful or not
 
-#/account/center/components/Follower
+#/account/center/components/Follower 
 * Follower tab
-## getPersonalFollower()
-* Path: `/api/getPersonalFollower` (user.js)
-* Method: GET
-* Input:
-  1. username
+## getPersonalFollower() (+)
+* Path: `/api/user/followers` (user.js)
+* Method: POST
+* Input:  no input
 * Return
   1. lists of followers, each follower includes username and avatar, in the order of time
 ## removeFollower()
@@ -364,9 +363,9 @@ PENDING
 
 #/account/center/components/Following
 * Following tab
-## getPersonalFollowing()
-* Path: `/api/getPersonalFollowing` (user.js)
-* Method: GET
+## getPersonalFollowing() (+)
+* Path: `/api/user/followees` (user.js)
+* Method: POST
 * Input:
   1. username
 * Return
