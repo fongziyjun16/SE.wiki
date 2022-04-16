@@ -7,7 +7,7 @@ Welcome to the Gator Forum wiki!
   - Installation of NodeJS in remote server.
   - Copy the whole **GFfrontend** folder to the remote server.
   - `cd` into **GFfrontend** folder and run
-    - `npm run install`
+    - `npm install`
     - `npm run build`
     - `npm run serve`
     - Frontend Server will start and the port will be displayed
