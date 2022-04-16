@@ -2,6 +2,15 @@ Welcome to the Gator Forum wiki!
 
 ## GF Frontend
 
+- Frontend Deployment
+
+  - Installation of NodeJS in remote server.
+  - Copy the whole **GFfrontend** folder to the remote server.
+  - `cd` into **GFfrontend** folder and run
+    - `npm run build`
+    - `npm run serve`
+    - Frontend Server will start and the port will be displayed
+
 ## GF Backend
 - [API Documentation](https://github.com/fongziyjun16/SE/wiki/Gator-Forum-Backend-API-Docs).
 
