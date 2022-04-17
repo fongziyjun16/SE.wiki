@@ -1,6 +1,7 @@
 Welcome to the Gator Forum wiki!
 
 ## GF Frontend
+- [Frontend API Documentation](https://github.com/fongziyjun16/SE/wiki/Frontend-Requirements).
 
 ## GF Backend
 - [API Documentation](https://github.com/fongziyjun16/SE/wiki/Gator-Forum-Backend-API-Docs).
